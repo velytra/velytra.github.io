@@ -3,12 +3,13 @@
 > Velytra is a multisport training and coaching platform. This site presents the public brand, core product positioning, and launch information.
 
 Canonical site: https://www.velytra.org/
-Last updated: 2026-11-27
+Last updated: 2026-12-27
 
 ## Languages
 - [English (default)](https://www.velytra.org/)
 - [Català](https://www.velytra.org/ca/)
 - [Español](https://www.velytra.org/es/)
+- [Français](https://www.velytra.org/fr/)
 
 ## Key pages
 - [Home (EN)](https://www.velytra.org/): Main landing page
